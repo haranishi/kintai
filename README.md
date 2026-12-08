@@ -1,5 +1,7 @@
 # kintai（勤怠）
 
+> **移転しました / Moved：** このリポジトリは [haranishi/oss-apps の `apps/kintai/`](https://github.com/haranishi/oss-apps/tree/main/apps/kintai) へ移しました（2026年12月）。開発と、Issue・PR の受け付けは移転先で続けます。ここは、それまでの記録として読み取り専用で残しています。 Development continues in [haranishi/oss-apps](https://github.com/haranishi/oss-apps/tree/main/apps/kintai); this repository is kept as a read-only record.
+
 [![ci](https://github.com/haranishi/kintai/actions/workflows/ci.yml/badge.svg)](https://github.com/haranishi/kintai/actions/workflows/ci.yml)
 
 [English quickstart](docs/en/quickstart.md) · [月次画面](docs/review.md) · [MCP](docs/mcp.md) · [試験とCI](docs/testing.md)
