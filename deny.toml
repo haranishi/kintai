@@ -47,6 +47,11 @@ deny = [
 
 [advisories]
 yanked = "deny"
+ignore = [
+    # chrono は保守が止まった（2026-09）。試験の中で、暦の計算を突き合わせる別実装（AC-02）として
+    # だけ使い、配る実行ファイルには入らない。置き換えるかどうかは、AC-02 の書き方と一緒に決める。
+    { id = "RUSTSEC-2026-0543", reason = "試験だけで使う暦の別実装。配る実行ファイルには入らない" },
+]
 
 [sources]
 unknown-registry = "deny"
